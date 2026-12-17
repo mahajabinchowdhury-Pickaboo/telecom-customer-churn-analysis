@@ -76,7 +76,7 @@ The LightGBM model achieved the following results on the held-out test data:
 | Top-decile Test Churn Rate | 78.96% |
 | Held-out Churn Captured | 15.93% |
 
-These results indicate that the model can help identify customer segments with relatively higher churn risk. However, its predictive performance is moderate and should be improved and validated before real-world deployment.
+These results indicate that the model can help identify customer segments with relatively higher churn risk. However, its predictive performance can be more improved and validated before real-world deployment.
 
 ## Business Recommendations
 
