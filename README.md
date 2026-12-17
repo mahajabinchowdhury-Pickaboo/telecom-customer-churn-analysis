@@ -40,6 +40,8 @@ The analysis uses two datasets:
 
 The datasets are merged using `Customer_ID` to create a consolidated customer dataset.
 
+Note: The original datasets are not included in this repository because of the huge file size. Please ensure you have authorized access to the data before running the notebook.
+
 ## Tools & Technologies
 
 - Python
@@ -112,5 +114,4 @@ The proposed financial analysis uses illustrative assumptions. Actual retention 
 
 - Jupyter Notebook containing the data analysis and machine learning workflow.
 - A PDF file containing the business proposal outlining the customer retention strategy.
-- Dataset folder containing two datasets used in this project
-- Output folder containing visual results
+- Output folder containing visual results.
