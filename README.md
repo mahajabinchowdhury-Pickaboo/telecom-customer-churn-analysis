@@ -40,8 +40,6 @@ The analysis uses two datasets:
 
 The datasets are merged using `Customer_ID` to create a consolidated customer dataset.
 
-**Note:** The original datasets are not included in this repository. Please ensure you have authorized access to the data before running the notebook.
-
 ## Tools & Technologies
 
 - Python
